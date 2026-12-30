@@ -1,0 +1,320 @@
+﻿exam_slug,subject_id,subject_en,question_count,questions_with_text,slug,title,date,exam_number,total_questions,actual_questions,subject_percentage
+10th_bcs,1,Bangla Language & Literature,18,18,10th_bcs,10th BCS,1989-01-01,10,100,100,18.0
+10th_bcs,2,English Language & Literature,16,16,10th_bcs,10th BCS,1989-01-01,10,100,100,16.0
+10th_bcs,3,Bangladesh Affairs,18,18,10th_bcs,10th BCS,1989-01-01,10,100,100,18.0
+10th_bcs,4,International Affairs,17,17,10th_bcs,10th BCS,1989-01-01,10,100,100,17.0
+10th_bcs,6,General Science,15,15,10th_bcs,10th BCS,1989-01-01,10,100,100,15.0
+10th_bcs,8,Mathematical Reasoning,16,16,10th_bcs,10th BCS,1989-01-01,10,100,100,16.0
+11st_bcs,1,Bangla Language & Literature,17,17,11st_bcs,11st BCS,1991-10-17,11,100,100,17.0
+11st_bcs,2,English Language & Literature,16,16,11st_bcs,11st BCS,1991-10-17,11,100,100,16.0
+11st_bcs,3,Bangladesh Affairs,19,19,11st_bcs,11st BCS,1991-10-17,11,100,100,19.0
+11st_bcs,4,International Affairs,16,16,11st_bcs,11st BCS,1991-10-17,11,100,100,16.0
+11st_bcs,6,General Science,13,13,11st_bcs,11st BCS,1991-10-17,11,100,100,13.0
+11st_bcs,7,Computer & Information Technology,2,2,11st_bcs,11st BCS,1991-10-17,11,100,100,2.0
+11st_bcs,8,Mathematical Reasoning,17,16,11st_bcs,11st BCS,1991-10-17,11,100,100,17.0
+12nd_bcs,1,Bangla Language & Literature,21,21,12nd_bcs,12nd BCS,1991-01-01,12,100,100,21.0
+12nd_bcs,2,English Language & Literature,16,16,12nd_bcs,12nd BCS,1991-01-01,12,100,100,16.0
+12nd_bcs,3,Bangladesh Affairs,17,17,12nd_bcs,12nd BCS,1991-01-01,12,100,100,17.0
+12nd_bcs,4,International Affairs,13,13,12nd_bcs,12nd BCS,1991-01-01,12,100,100,13.0
+12nd_bcs,6,General Science,17,17,12nd_bcs,12nd BCS,1991-01-01,12,100,100,17.0
+12nd_bcs,8,Mathematical Reasoning,16,16,12nd_bcs,12nd BCS,1991-01-01,12,100,100,16.0
+13rd_bcs,1,Bangla Language & Literature,21,21,13rd_bcs,13rd BCS,1992-01-01,13,100,100,21.0
+13rd_bcs,2,English Language & Literature,20,20,13rd_bcs,13rd BCS,1992-01-01,13,100,100,20.0
+13rd_bcs,3,Bangladesh Affairs,19,19,13rd_bcs,13rd BCS,1992-01-01,13,100,100,19.0
+13rd_bcs,4,International Affairs,20,20,13rd_bcs,13rd BCS,1992-01-01,13,100,100,20.0
+13rd_bcs,6,General Science,10,10,13rd_bcs,13rd BCS,1992-01-01,13,100,100,10.0
+13rd_bcs,8,Mathematical Reasoning,9,9,13rd_bcs,13rd BCS,1992-01-01,13,100,100,9.0
+13rd_bcs,9,Mental Ability,1,1,13rd_bcs,13rd BCS,1992-01-01,13,100,100,1.0
+14th_bcs,1,Bangla Language & Literature,20,20,14th_bcs,14th BCS,1992-01-01,14,100,100,20.0
+14th_bcs,2,English Language & Literature,20,20,14th_bcs,14th BCS,1992-01-01,14,100,100,20.0
+14th_bcs,3,Bangladesh Affairs,21,21,14th_bcs,14th BCS,1992-01-01,14,100,100,21.0
+14th_bcs,4,International Affairs,19,19,14th_bcs,14th BCS,1992-01-01,14,100,100,19.0
+14th_bcs,6,General Science,9,9,14th_bcs,14th BCS,1992-01-01,14,100,100,9.0
+14th_bcs,8,Mathematical Reasoning,11,11,14th_bcs,14th BCS,1992-01-01,14,100,100,11.0
+15th_bcs,1,Bangla Language & Literature,20,20,15th_bcs,15th BCS,1993-01-01,15,100,100,20.0
+15th_bcs,2,English Language & Literature,20,20,15th_bcs,15th BCS,1993-01-01,15,100,100,20.0
+15th_bcs,3,Bangladesh Affairs,18,18,15th_bcs,15th BCS,1993-01-01,15,100,100,18.0
+15th_bcs,4,International Affairs,19,19,15th_bcs,15th BCS,1993-01-01,15,100,100,19.0
+15th_bcs,5,"Geography, Environment & Disaster Management",3,3,15th_bcs,15th BCS,1993-01-01,15,100,100,3.0
+15th_bcs,6,General Science,9,9,15th_bcs,15th BCS,1993-01-01,15,100,100,9.0
+15th_bcs,7,Computer & Information Technology,1,1,15th_bcs,15th BCS,1993-01-01,15,100,100,1.0
+15th_bcs,8,Mathematical Reasoning,10,10,15th_bcs,15th BCS,1993-01-01,15,100,100,10.0
+16th_bcs,1,Bangla Language & Literature,20,20,16th_bcs,16th BCS,1994-01-01,16,100,100,20.0
+16th_bcs,2,English Language & Literature,20,20,16th_bcs,16th BCS,1994-01-01,16,100,100,20.0
+16th_bcs,3,Bangladesh Affairs,20,20,16th_bcs,16th BCS,1994-01-01,16,100,100,20.0
+16th_bcs,4,International Affairs,20,20,16th_bcs,16th BCS,1994-01-01,16,100,100,20.0
+16th_bcs,5,"Geography, Environment & Disaster Management",1,1,16th_bcs,16th BCS,1994-01-01,16,100,100,1.0
+16th_bcs,6,General Science,9,9,16th_bcs,16th BCS,1994-01-01,16,100,100,9.0
+16th_bcs,8,Mathematical Reasoning,10,10,16th_bcs,16th BCS,1994-01-01,16,100,100,10.0
+17th_bcs,1,Bangla Language & Literature,20,20,17th_bcs,17th BCS,1995-01-01,17,100,100,20.0
+17th_bcs,2,English Language & Literature,21,21,17th_bcs,17th BCS,1995-01-01,17,100,100,21.0
+17th_bcs,3,Bangladesh Affairs,8,8,17th_bcs,17th BCS,1995-01-01,17,100,100,8.0
+17th_bcs,4,International Affairs,21,21,17th_bcs,17th BCS,1995-01-01,17,100,100,21.0
+17th_bcs,5,"Geography, Environment & Disaster Management",7,7,17th_bcs,17th BCS,1995-01-01,17,100,100,7.000000000000001
+17th_bcs,6,General Science,7,7,17th_bcs,17th BCS,1995-01-01,17,100,100,7.000000000000001
+17th_bcs,7,Computer & Information Technology,1,1,17th_bcs,17th BCS,1995-01-01,17,100,100,1.0
+17th_bcs,8,Mathematical Reasoning,14,14,17th_bcs,17th BCS,1995-01-01,17,100,100,14.000000000000002
+17th_bcs,9,Mental Ability,1,1,17th_bcs,17th BCS,1995-01-01,17,100,100,1.0
+18th_bcs,1,Bangla Language & Literature,21,21,18th_bcs,18th BCS,1996-10-10,18,100,100,21.0
+18th_bcs,2,English Language & Literature,23,23,18th_bcs,18th BCS,1996-10-10,18,100,100,23.0
+18th_bcs,3,Bangladesh Affairs,15,15,18th_bcs,18th BCS,1996-10-10,18,100,100,15.0
+18th_bcs,4,International Affairs,12,12,18th_bcs,18th BCS,1996-10-10,18,100,100,12.0
+18th_bcs,5,"Geography, Environment & Disaster Management",8,8,18th_bcs,18th BCS,1996-10-10,18,100,100,8.0
+18th_bcs,6,General Science,6,6,18th_bcs,18th BCS,1996-10-10,18,100,100,6.0
+18th_bcs,8,Mathematical Reasoning,15,15,18th_bcs,18th BCS,1996-10-10,18,100,100,15.0
+19th_bcs,1,Bangla Language & Literature,3,3,19th_bcs,19th BCS,1998-12-11,19,50,50,6.0
+19th_bcs,3,Bangladesh Affairs,23,23,19th_bcs,19th BCS,1998-12-11,19,50,50,46.0
+19th_bcs,4,International Affairs,11,11,19th_bcs,19th BCS,1998-12-11,19,50,50,22.0
+19th_bcs,5,"Geography, Environment & Disaster Management",3,3,19th_bcs,19th BCS,1998-12-11,19,50,50,6.0
+19th_bcs,6,General Science,9,9,19th_bcs,19th BCS,1998-12-11,19,50,50,18.0
+19th_bcs,7,Computer & Information Technology,1,1,19th_bcs,19th BCS,1998-12-11,19,50,50,2.0
+20th_bcs,1,Bangla Language & Literature,20,20,20th_bcs,20th BCS,1998-12-11,20,100,100,20.0
+20th_bcs,2,English Language & Literature,20,20,20th_bcs,20th BCS,1998-12-11,20,100,100,20.0
+20th_bcs,3,Bangladesh Affairs,20,20,20th_bcs,20th BCS,1998-12-11,20,100,100,20.0
+20th_bcs,4,International Affairs,20,20,20th_bcs,20th BCS,1998-12-11,20,100,100,20.0
+20th_bcs,6,General Science,10,10,20th_bcs,20th BCS,1998-12-11,20,100,100,10.0
+20th_bcs,8,Mathematical Reasoning,10,10,20th_bcs,20th BCS,1998-12-11,20,100,100,10.0
+21st_bcs,1,Bangla Language & Literature,20,20,21st_bcs,21st BCS,1999-12-24,21,100,100,20.0
+21st_bcs,2,English Language & Literature,20,20,21st_bcs,21st BCS,1999-12-24,21,100,100,20.0
+21st_bcs,3,Bangladesh Affairs,5,5,21st_bcs,21st BCS,1999-12-24,21,100,100,5.0
+21st_bcs,4,International Affairs,18,18,21st_bcs,21st BCS,1999-12-24,21,100,100,18.0
+21st_bcs,5,"Geography, Environment & Disaster Management",17,17,21st_bcs,21st BCS,1999-12-24,21,100,100,17.0
+21st_bcs,6,General Science,10,10,21st_bcs,21st BCS,1999-12-24,21,100,100,10.0
+21st_bcs,8,Mathematical Reasoning,10,10,21st_bcs,21st BCS,1999-12-24,21,100,100,10.0
+22nd_bcs,1,Bangla Language & Literature,20,20,22nd_bcs,22nd BCS,2001-02-02,22,100,100,20.0
+22nd_bcs,2,English Language & Literature,20,20,22nd_bcs,22nd BCS,2001-02-02,22,100,100,20.0
+22nd_bcs,3,Bangladesh Affairs,21,21,22nd_bcs,22nd BCS,2001-02-02,22,100,100,21.0
+22nd_bcs,4,International Affairs,19,19,22nd_bcs,22nd BCS,2001-02-02,22,100,100,19.0
+22nd_bcs,6,General Science,10,10,22nd_bcs,22nd BCS,2001-02-02,22,100,100,10.0
+22nd_bcs,8,Mathematical Reasoning,10,10,22nd_bcs,22nd BCS,2001-02-02,22,100,100,10.0
+23rd_bcs,1,Bangla Language & Literature,20,20,23rd_bcs,23rd BCS,2001-03-23,23,100,100,20.0
+23rd_bcs,2,English Language & Literature,20,20,23rd_bcs,23rd BCS,2001-03-23,23,100,100,20.0
+23rd_bcs,3,Bangladesh Affairs,4,4,23rd_bcs,23rd BCS,2001-03-23,23,100,100,4.0
+23rd_bcs,4,International Affairs,20,20,23rd_bcs,23rd BCS,2001-03-23,23,100,100,20.0
+23rd_bcs,6,General Science,25,25,23rd_bcs,23rd BCS,2001-03-23,23,100,100,25.0
+23rd_bcs,7,Computer & Information Technology,1,1,23rd_bcs,23rd BCS,2001-03-23,23,100,100,1.0
+23rd_bcs,8,Mathematical Reasoning,10,10,23rd_bcs,23rd BCS,2001-03-23,23,100,100,10.0
+24th_bcs,1,Bangla Language & Literature,20,20,24th_bcs,24th BCS,2003-08-08,24,100,100,20.0
+24th_bcs,2,English Language & Literature,20,20,24th_bcs,24th BCS,2003-08-08,24,100,100,20.0
+24th_bcs,3,Bangladesh Affairs,20,20,24th_bcs,24th BCS,2003-08-08,24,100,100,20.0
+24th_bcs,4,International Affairs,20,20,24th_bcs,24th BCS,2003-08-08,24,100,100,20.0
+24th_bcs,6,General Science,9,9,24th_bcs,24th BCS,2003-08-08,24,100,100,9.0
+24th_bcs,7,Computer & Information Technology,1,1,24th_bcs,24th BCS,2003-08-08,24,100,100,1.0
+24th_bcs,8,Mathematical Reasoning,10,10,24th_bcs,24th BCS,2003-08-08,24,100,100,10.0
+25th_bcs,1,Bangla Language & Literature,20,20,25th_bcs,25th BCS,2004-03-09,25,100,100,20.0
+25th_bcs,2,English Language & Literature,20,20,25th_bcs,25th BCS,2004-03-09,25,100,100,20.0
+25th_bcs,3,Bangladesh Affairs,20,20,25th_bcs,25th BCS,2004-03-09,25,100,100,20.0
+25th_bcs,4,International Affairs,20,20,25th_bcs,25th BCS,2004-03-09,25,100,100,20.0
+25th_bcs,6,General Science,7,7,25th_bcs,25th BCS,2004-03-09,25,100,100,7.000000000000001
+25th_bcs,8,Mathematical Reasoning,13,13,25th_bcs,25th BCS,2004-03-09,25,100,100,13.0
+26th_bcs,1,Bangla Language & Literature,39,39,26th_bcs,26th BCS,2000-12-13,26,200,200,19.5
+26th_bcs,2,English Language & Literature,40,40,26th_bcs,26th BCS,2000-12-13,26,200,200,20.0
+26th_bcs,3,Bangladesh Affairs,41,41,26th_bcs,26th BCS,2000-12-13,26,200,200,20.5
+26th_bcs,4,International Affairs,40,40,26th_bcs,26th BCS,2000-12-13,26,200,200,20.0
+26th_bcs,6,General Science,20,20,26th_bcs,26th BCS,2000-12-13,26,200,200,10.0
+26th_bcs,8,Mathematical Reasoning,20,20,26th_bcs,26th BCS,2000-12-13,26,200,200,10.0
+27th_bcs,1,Bangla Language & Literature,20,20,27th_bcs,27th BCS,2005-11-18,27,100,100,20.0
+27th_bcs,2,English Language & Literature,20,20,27th_bcs,27th BCS,2005-11-18,27,100,100,20.0
+27th_bcs,3,Bangladesh Affairs,20,20,27th_bcs,27th BCS,2005-11-18,27,100,100,20.0
+27th_bcs,4,International Affairs,20,20,27th_bcs,27th BCS,2005-11-18,27,100,100,20.0
+27th_bcs,6,General Science,10,10,27th_bcs,27th BCS,2005-11-18,27,100,100,10.0
+27th_bcs,8,Mathematical Reasoning,10,10,27th_bcs,27th BCS,2005-11-18,27,100,100,10.0
+28th_bcs,1,Bangla Language & Literature,20,20,28th_bcs,28th BCS,2008-11-28,28,100,100,20.0
+28th_bcs,2,English Language & Literature,24,24,28th_bcs,28th BCS,2008-11-28,28,100,100,24.0
+28th_bcs,3,Bangladesh Affairs,10,10,28th_bcs,28th BCS,2008-11-28,28,100,100,10.0
+28th_bcs,4,International Affairs,10,10,28th_bcs,28th BCS,2008-11-28,28,100,100,10.0
+28th_bcs,5,"Geography, Environment & Disaster Management",3,3,28th_bcs,28th BCS,2008-11-28,28,100,100,3.0
+28th_bcs,6,General Science,19,19,28th_bcs,28th BCS,2008-11-28,28,100,100,19.0
+28th_bcs,7,Computer & Information Technology,1,1,28th_bcs,28th BCS,2008-11-28,28,100,100,1.0
+28th_bcs,8,Mathematical Reasoning,6,6,28th_bcs,28th BCS,2008-11-28,28,100,100,6.0
+28th_bcs,9,Mental Ability,7,7,28th_bcs,28th BCS,2008-11-28,28,100,100,7.000000000000001
+29th_bcs,1,Bangla Language & Literature,22,22,29th_bcs,29th BCS,2009-08-14,29,100,100,22.0
+29th_bcs,2,English Language & Literature,20,20,29th_bcs,29th BCS,2009-08-14,29,100,100,20.0
+29th_bcs,3,Bangladesh Affairs,11,11,29th_bcs,29th BCS,2009-08-14,29,100,100,11.0
+29th_bcs,4,International Affairs,12,12,29th_bcs,29th BCS,2009-08-14,29,100,100,12.0
+29th_bcs,5,"Geography, Environment & Disaster Management",3,3,29th_bcs,29th BCS,2009-08-14,29,100,100,3.0
+29th_bcs,6,General Science,21,21,29th_bcs,29th BCS,2009-08-14,29,100,100,21.0
+29th_bcs,7,Computer & Information Technology,1,1,29th_bcs,29th BCS,2009-08-14,29,100,100,1.0
+29th_bcs,8,Mathematical Reasoning,10,10,29th_bcs,29th BCS,2009-08-14,29,100,100,10.0
+30th_bcs,1,Bangla Language & Literature,20,20,30th_bcs,30th BCS,2010-07-30,30,100,100,20.0
+30th_bcs,2,English Language & Literature,20,20,30th_bcs,30th BCS,2010-07-30,30,100,100,20.0
+30th_bcs,3,Bangladesh Affairs,10,10,30th_bcs,30th BCS,2010-07-30,30,100,100,10.0
+30th_bcs,4,International Affairs,11,11,30th_bcs,30th BCS,2010-07-30,30,100,100,11.0
+30th_bcs,5,"Geography, Environment & Disaster Management",1,1,30th_bcs,30th BCS,2010-07-30,30,100,100,1.0
+30th_bcs,6,General Science,17,17,30th_bcs,30th BCS,2010-07-30,30,100,100,17.0
+30th_bcs,7,Computer & Information Technology,1,1,30th_bcs,30th BCS,2010-07-30,30,100,100,1.0
+30th_bcs,8,Mathematical Reasoning,20,20,30th_bcs,30th BCS,2010-07-30,30,100,100,20.0
+31st_bcs,1,Bangla Language & Literature,20,20,31st_bcs,31st BCS,2011-05-27,31,100,100,20.0
+31st_bcs,2,English Language & Literature,20,20,31st_bcs,31st BCS,2011-05-27,31,100,100,20.0
+31st_bcs,3,Bangladesh Affairs,10,10,31st_bcs,31st BCS,2011-05-27,31,100,100,10.0
+31st_bcs,4,International Affairs,10,10,31st_bcs,31st BCS,2011-05-27,31,100,100,10.0
+31st_bcs,6,General Science,18,18,31st_bcs,31st BCS,2011-05-27,31,100,100,18.0
+31st_bcs,7,Computer & Information Technology,2,2,31st_bcs,31st BCS,2011-05-27,31,100,100,2.0
+31st_bcs,8,Mathematical Reasoning,20,20,31st_bcs,31st BCS,2011-05-27,31,100,100,20.0
+32nd_bcs,1,Bangla Language & Literature,20,20,32nd_bcs,32nd BCS,2012-03-03,32,100,100,20.0
+32nd_bcs,2,English Language & Literature,20,20,32nd_bcs,32nd BCS,2012-03-03,32,100,100,20.0
+32nd_bcs,3,Bangladesh Affairs,11,11,32nd_bcs,32nd BCS,2012-03-03,32,100,100,11.0
+32nd_bcs,4,International Affairs,10,10,32nd_bcs,32nd BCS,2012-03-03,32,100,100,10.0
+32nd_bcs,6,General Science,16,16,32nd_bcs,32nd BCS,2012-03-03,32,100,100,16.0
+32nd_bcs,7,Computer & Information Technology,3,3,32nd_bcs,32nd BCS,2012-03-03,32,100,100,3.0
+32nd_bcs,8,Mathematical Reasoning,20,20,32nd_bcs,32nd BCS,2012-03-03,32,100,100,20.0
+33rd_bcs,1,Bangla Language & Literature,20,20,33rd_bcs,33rd BCS,2012-06-01,33,100,100,20.0
+33rd_bcs,2,English Language & Literature,20,20,33rd_bcs,33rd BCS,2012-06-01,33,100,100,20.0
+33rd_bcs,3,Bangladesh Affairs,16,16,33rd_bcs,33rd BCS,2012-06-01,33,100,100,16.0
+33rd_bcs,4,International Affairs,4,4,33rd_bcs,33rd BCS,2012-06-01,33,100,100,4.0
+33rd_bcs,6,General Science,19,19,33rd_bcs,33rd BCS,2012-06-01,33,100,100,19.0
+33rd_bcs,7,Computer & Information Technology,1,1,33rd_bcs,33rd BCS,2012-06-01,33,100,100,1.0
+33rd_bcs,8,Mathematical Reasoning,20,20,33rd_bcs,33rd BCS,2012-06-01,33,100,100,20.0
+34th_bcs,1,Bangla Language & Literature,20,20,34th_bcs,34th BCS,2013-05-24,34,100,100,20.0
+34th_bcs,2,English Language & Literature,5,5,34th_bcs,34th BCS,2013-05-24,34,100,100,5.0
+34th_bcs,3,Bangladesh Affairs,12,12,34th_bcs,34th BCS,2013-05-24,34,100,100,12.0
+34th_bcs,4,International Affairs,16,16,34th_bcs,34th BCS,2013-05-24,34,100,100,16.0
+34th_bcs,6,General Science,23,23,34th_bcs,34th BCS,2013-05-24,34,100,100,23.0
+34th_bcs,7,Computer & Information Technology,1,1,34th_bcs,34th BCS,2013-05-24,34,100,100,1.0
+34th_bcs,8,Mathematical Reasoning,12,12,34th_bcs,34th BCS,2013-05-24,34,100,100,12.0
+34th_bcs,9,Mental Ability,11,10,34th_bcs,34th BCS,2013-05-24,34,100,100,11.0
+35th_bcs,1,Bangla Language & Literature,35,35,35th_bcs,35th BCS,2015-03-06,35,200,200,17.5
+35th_bcs,2,English Language & Literature,35,35,35th_bcs,35th BCS,2015-03-06,35,200,200,17.5
+35th_bcs,3,Bangladesh Affairs,30,30,35th_bcs,35th BCS,2015-03-06,35,200,200,15.0
+35th_bcs,4,International Affairs,20,20,35th_bcs,35th BCS,2015-03-06,35,200,200,10.0
+35th_bcs,5,"Geography, Environment & Disaster Management",10,10,35th_bcs,35th BCS,2015-03-06,35,200,200,5.0
+35th_bcs,6,General Science,15,15,35th_bcs,35th BCS,2015-03-06,35,200,200,7.5
+35th_bcs,7,Computer & Information Technology,15,15,35th_bcs,35th BCS,2015-03-06,35,200,200,7.5
+35th_bcs,8,Mathematical Reasoning,15,15,35th_bcs,35th BCS,2015-03-06,35,200,200,7.5
+35th_bcs,9,Mental Ability,15,11,35th_bcs,35th BCS,2015-03-06,35,200,200,7.5
+35th_bcs,10,"Ethics, Values & Good Governance",10,10,35th_bcs,35th BCS,2015-03-06,35,200,200,5.0
+36th_bcs,1,Bangla Language & Literature,35,35,36th_bcs,36th BCS,2016-01-08,36,200,200,17.5
+36th_bcs,2,English Language & Literature,35,35,36th_bcs,36th BCS,2016-01-08,36,200,200,17.5
+36th_bcs,3,Bangladesh Affairs,31,31,36th_bcs,36th BCS,2016-01-08,36,200,200,15.5
+36th_bcs,4,International Affairs,20,20,36th_bcs,36th BCS,2016-01-08,36,200,200,10.0
+36th_bcs,5,"Geography, Environment & Disaster Management",10,10,36th_bcs,36th BCS,2016-01-08,36,200,200,5.0
+36th_bcs,6,General Science,14,14,36th_bcs,36th BCS,2016-01-08,36,200,200,7.000000000000001
+36th_bcs,7,Computer & Information Technology,15,15,36th_bcs,36th BCS,2016-01-08,36,200,200,7.5
+36th_bcs,8,Mathematical Reasoning,15,14,36th_bcs,36th BCS,2016-01-08,36,200,200,7.5
+36th_bcs,9,Mental Ability,15,11,36th_bcs,36th BCS,2016-01-08,36,200,200,7.5
+36th_bcs,10,"Ethics, Values & Good Governance",10,10,36th_bcs,36th BCS,2016-01-08,36,200,200,5.0
+37th_bcs,1,Bangla Language & Literature,35,35,37th_bcs,37th BCS,2016-09-30,37,200,200,17.5
+37th_bcs,2,English Language & Literature,35,35,37th_bcs,37th BCS,2016-09-30,37,200,200,17.5
+37th_bcs,3,Bangladesh Affairs,30,30,37th_bcs,37th BCS,2016-09-30,37,200,200,15.0
+37th_bcs,4,International Affairs,20,20,37th_bcs,37th BCS,2016-09-30,37,200,200,10.0
+37th_bcs,5,"Geography, Environment & Disaster Management",10,10,37th_bcs,37th BCS,2016-09-30,37,200,200,5.0
+37th_bcs,6,General Science,15,15,37th_bcs,37th BCS,2016-09-30,37,200,200,7.5
+37th_bcs,7,Computer & Information Technology,15,15,37th_bcs,37th BCS,2016-09-30,37,200,200,7.5
+37th_bcs,8,Mathematical Reasoning,15,14,37th_bcs,37th BCS,2016-09-30,37,200,200,7.5
+37th_bcs,9,Mental Ability,15,14,37th_bcs,37th BCS,2016-09-30,37,200,200,7.5
+37th_bcs,10,"Ethics, Values & Good Governance",10,10,37th_bcs,37th BCS,2016-09-30,37,200,200,5.0
+38th_bcs,1,Bangla Language & Literature,36,36,38th_bcs,38th BCS,2017-12-29,38,200,200,18.0
+38th_bcs,2,English Language & Literature,34,34,38th_bcs,38th BCS,2017-12-29,38,200,200,17.0
+38th_bcs,3,Bangladesh Affairs,30,30,38th_bcs,38th BCS,2017-12-29,38,200,200,15.0
+38th_bcs,4,International Affairs,20,20,38th_bcs,38th BCS,2017-12-29,38,200,200,10.0
+38th_bcs,5,"Geography, Environment & Disaster Management",10,10,38th_bcs,38th BCS,2017-12-29,38,200,200,5.0
+38th_bcs,6,General Science,15,15,38th_bcs,38th BCS,2017-12-29,38,200,200,7.5
+38th_bcs,7,Computer & Information Technology,15,15,38th_bcs,38th BCS,2017-12-29,38,200,200,7.5
+38th_bcs,8,Mathematical Reasoning,15,14,38th_bcs,38th BCS,2017-12-29,38,200,200,7.5
+38th_bcs,9,Mental Ability,15,11,38th_bcs,38th BCS,2017-12-29,38,200,200,7.5
+38th_bcs,10,"Ethics, Values & Good Governance",10,10,38th_bcs,38th BCS,2017-12-29,38,200,200,5.0
+39th_bcs,1,Bangla Language & Literature,24,24,39th_bcs,39th BCS,2018-08-03,39,100,100,24.0
+39th_bcs,2,English Language & Literature,21,21,39th_bcs,39th BCS,2018-08-03,39,100,100,21.0
+39th_bcs,3,Bangladesh Affairs,15,15,39th_bcs,39th BCS,2018-08-03,39,100,100,15.0
+39th_bcs,4,International Affairs,20,20,39th_bcs,39th BCS,2018-08-03,39,100,100,20.0
+39th_bcs,5,"Geography, Environment & Disaster Management",1,1,39th_bcs,39th BCS,2018-08-03,39,100,100,1.0
+39th_bcs,8,Mathematical Reasoning,10,10,39th_bcs,39th BCS,2018-08-03,39,100,100,10.0
+39th_bcs,9,Mental Ability,9,9,39th_bcs,39th BCS,2018-08-03,39,100,100,9.0
+40th_bcs,1,Bangla Language & Literature,35,35,40th_bcs,40th BCS,2019-05-03,40,200,200,17.5
+40th_bcs,2,English Language & Literature,35,35,40th_bcs,40th BCS,2019-05-03,40,200,200,17.5
+40th_bcs,3,Bangladesh Affairs,30,30,40th_bcs,40th BCS,2019-05-03,40,200,200,15.0
+40th_bcs,4,International Affairs,20,20,40th_bcs,40th BCS,2019-05-03,40,200,200,10.0
+40th_bcs,5,"Geography, Environment & Disaster Management",10,10,40th_bcs,40th BCS,2019-05-03,40,200,200,5.0
+40th_bcs,6,General Science,15,15,40th_bcs,40th BCS,2019-05-03,40,200,200,7.5
+40th_bcs,7,Computer & Information Technology,15,15,40th_bcs,40th BCS,2019-05-03,40,200,200,7.5
+40th_bcs,8,Mathematical Reasoning,15,14,40th_bcs,40th BCS,2019-05-03,40,200,200,7.5
+40th_bcs,9,Mental Ability,15,11,40th_bcs,40th BCS,2019-05-03,40,200,200,7.5
+40th_bcs,10,"Ethics, Values & Good Governance",10,10,40th_bcs,40th BCS,2019-05-03,40,200,200,5.0
+41st_bcs,1,Bangla Language & Literature,35,35,41st_bcs,41st BCS,2021-03-19,41,200,200,17.5
+41st_bcs,2,English Language & Literature,35,35,41st_bcs,41st BCS,2021-03-19,41,200,200,17.5
+41st_bcs,3,Bangladesh Affairs,30,30,41st_bcs,41st BCS,2021-03-19,41,200,200,15.0
+41st_bcs,4,International Affairs,20,20,41st_bcs,41st BCS,2021-03-19,41,200,200,10.0
+41st_bcs,5,"Geography, Environment & Disaster Management",10,10,41st_bcs,41st BCS,2021-03-19,41,200,200,5.0
+41st_bcs,6,General Science,15,15,41st_bcs,41st BCS,2021-03-19,41,200,200,7.5
+41st_bcs,7,Computer & Information Technology,15,15,41st_bcs,41st BCS,2021-03-19,41,200,200,7.5
+41st_bcs,8,Mathematical Reasoning,15,15,41st_bcs,41st BCS,2021-03-19,41,200,200,7.5
+41st_bcs,9,Mental Ability,15,14,41st_bcs,41st BCS,2021-03-19,41,200,200,7.5
+41st_bcs,10,"Ethics, Values & Good Governance",10,10,41st_bcs,41st BCS,2021-03-19,41,200,200,5.0
+42nd_bcs,1,Bangla Language & Literature,19,19,42nd_bcs,42nd BCS,2021-02-26,42,100,100,19.0
+42nd_bcs,2,English Language & Literature,20,20,42nd_bcs,42nd BCS,2021-02-26,42,100,100,20.0
+42nd_bcs,3,Bangladesh Affairs,21,21,42nd_bcs,42nd BCS,2021-02-26,42,100,100,21.0
+42nd_bcs,4,International Affairs,20,20,42nd_bcs,42nd BCS,2021-02-26,42,100,100,20.0
+42nd_bcs,8,Mathematical Reasoning,13,13,42nd_bcs,42nd BCS,2021-02-26,42,100,100,13.0
+42nd_bcs,9,Mental Ability,7,6,42nd_bcs,42nd BCS,2021-02-26,42,100,100,7.000000000000001
+43rd_bcs,1,Bangla Language & Literature,35,35,43rd_bcs,43rd BCS,2021-10-29,43,200,200,17.5
+43rd_bcs,2,English Language & Literature,35,35,43rd_bcs,43rd BCS,2021-10-29,43,200,200,17.5
+43rd_bcs,3,Bangladesh Affairs,30,30,43rd_bcs,43rd BCS,2021-10-29,43,200,200,15.0
+43rd_bcs,4,International Affairs,20,20,43rd_bcs,43rd BCS,2021-10-29,43,200,200,10.0
+43rd_bcs,5,"Geography, Environment & Disaster Management",10,10,43rd_bcs,43rd BCS,2021-10-29,43,200,200,5.0
+43rd_bcs,6,General Science,12,12,43rd_bcs,43rd BCS,2021-10-29,43,200,200,6.0
+43rd_bcs,7,Computer & Information Technology,18,18,43rd_bcs,43rd BCS,2021-10-29,43,200,200,9.0
+43rd_bcs,8,Mathematical Reasoning,15,15,43rd_bcs,43rd BCS,2021-10-29,43,200,200,7.5
+43rd_bcs,9,Mental Ability,15,12,43rd_bcs,43rd BCS,2021-10-29,43,200,200,7.5
+43rd_bcs,10,"Ethics, Values & Good Governance",10,10,43rd_bcs,43rd BCS,2021-10-29,43,200,200,5.0
+44th_bcs,1,Bangla Language & Literature,37,37,44th_bcs,44th BCS,2022-05-27,44,200,200,18.5
+44th_bcs,2,English Language & Literature,35,35,44th_bcs,44th BCS,2022-05-27,44,200,200,17.5
+44th_bcs,3,Bangladesh Affairs,29,29,44th_bcs,44th BCS,2022-05-27,44,200,200,14.499999999999998
+44th_bcs,4,International Affairs,19,19,44th_bcs,44th BCS,2022-05-27,44,200,200,9.5
+44th_bcs,5,"Geography, Environment & Disaster Management",10,10,44th_bcs,44th BCS,2022-05-27,44,200,200,5.0
+44th_bcs,6,General Science,15,15,44th_bcs,44th BCS,2022-05-27,44,200,200,7.5
+44th_bcs,7,Computer & Information Technology,15,15,44th_bcs,44th BCS,2022-05-27,44,200,200,7.5
+44th_bcs,8,Mathematical Reasoning,15,15,44th_bcs,44th BCS,2022-05-27,44,200,200,7.5
+44th_bcs,9,Mental Ability,15,11,44th_bcs,44th BCS,2022-05-27,44,200,200,7.5
+44th_bcs,10,"Ethics, Values & Good Governance",10,10,44th_bcs,44th BCS,2022-05-27,44,200,200,5.0
+45th_bcs,1,Bangla Language & Literature,35,35,45th_bcs,45th BCS,2023-05-19,45,200,200,17.5
+45th_bcs,2,English Language & Literature,35,35,45th_bcs,45th BCS,2023-05-19,45,200,200,17.5
+45th_bcs,3,Bangladesh Affairs,30,30,45th_bcs,45th BCS,2023-05-19,45,200,200,15.0
+45th_bcs,4,International Affairs,21,21,45th_bcs,45th BCS,2023-05-19,45,200,200,10.5
+45th_bcs,5,"Geography, Environment & Disaster Management",9,9,45th_bcs,45th BCS,2023-05-19,45,200,200,4.5
+45th_bcs,6,General Science,15,15,45th_bcs,45th BCS,2023-05-19,45,200,200,7.5
+45th_bcs,7,Computer & Information Technology,15,15,45th_bcs,45th BCS,2023-05-19,45,200,200,7.5
+45th_bcs,8,Mathematical Reasoning,15,15,45th_bcs,45th BCS,2023-05-19,45,200,200,7.5
+45th_bcs,9,Mental Ability,15,13,45th_bcs,45th BCS,2023-05-19,45,200,200,7.5
+45th_bcs,10,"Ethics, Values & Good Governance",10,10,45th_bcs,45th BCS,2023-05-19,45,200,200,5.0
+46th_bcs,1,Bangla Language & Literature,35,35,46th_bcs,46th BCS,2024-04-26,46,200,200,17.5
+46th_bcs,2,English Language & Literature,35,35,46th_bcs,46th BCS,2024-04-26,46,200,200,17.5
+46th_bcs,3,Bangladesh Affairs,30,30,46th_bcs,46th BCS,2024-04-26,46,200,200,15.0
+46th_bcs,4,International Affairs,20,20,46th_bcs,46th BCS,2024-04-26,46,200,200,10.0
+46th_bcs,5,"Geography, Environment & Disaster Management",10,10,46th_bcs,46th BCS,2024-04-26,46,200,200,5.0
+46th_bcs,6,General Science,15,15,46th_bcs,46th BCS,2024-04-26,46,200,200,7.5
+46th_bcs,7,Computer & Information Technology,15,15,46th_bcs,46th BCS,2024-04-26,46,200,200,7.5
+46th_bcs,8,Mathematical Reasoning,15,15,46th_bcs,46th BCS,2024-04-26,46,200,200,7.5
+46th_bcs,9,Mental Ability,15,12,46th_bcs,46th BCS,2024-04-26,46,200,200,7.5
+46th_bcs,10,"Ethics, Values & Good Governance",10,10,46th_bcs,46th BCS,2024-04-26,46,200,200,5.0
+47th_bcs,1,Bangla Language & Literature,35,35,47th_bcs,47th BCS,2025-09-19,47,200,200,17.5
+47th_bcs,2,English Language & Literature,35,35,47th_bcs,47th BCS,2025-09-19,47,200,200,17.5
+47th_bcs,3,Bangladesh Affairs,30,30,47th_bcs,47th BCS,2025-09-19,47,200,200,15.0
+47th_bcs,4,International Affairs,20,20,47th_bcs,47th BCS,2025-09-19,47,200,200,10.0
+47th_bcs,5,"Geography, Environment & Disaster Management",10,10,47th_bcs,47th BCS,2025-09-19,47,200,200,5.0
+47th_bcs,6,General Science,15,15,47th_bcs,47th BCS,2025-09-19,47,200,200,7.5
+47th_bcs,7,Computer & Information Technology,15,15,47th_bcs,47th BCS,2025-09-19,47,200,200,7.5
+47th_bcs,8,Mathematical Reasoning,15,15,47th_bcs,47th BCS,2025-09-19,47,200,200,7.5
+47th_bcs,9,Mental Ability,15,15,47th_bcs,47th BCS,2025-09-19,47,200,200,7.5
+47th_bcs,10,"Ethics, Values & Good Governance",10,10,47th_bcs,47th BCS,2025-09-19,47,200,200,5.0
+48th_bcs,1,Bangla Language & Literature,23,23,48th_bcs,48th BCS,2025-07-18,48,100,100,23.0
+48th_bcs,2,English Language & Literature,20,20,48th_bcs,48th BCS,2025-07-18,48,100,100,20.0
+48th_bcs,3,Bangladesh Affairs,15,15,48th_bcs,48th BCS,2025-07-18,48,100,100,15.0
+48th_bcs,4,International Affairs,19,19,48th_bcs,48th BCS,2025-07-18,48,100,100,19.0
+48th_bcs,5,"Geography, Environment & Disaster Management",4,4,48th_bcs,48th BCS,2025-07-18,48,100,100,4.0
+48th_bcs,8,Mathematical Reasoning,16,16,48th_bcs,48th BCS,2025-07-18,48,100,100,16.0
+48th_bcs,9,Mental Ability,3,3,48th_bcs,48th BCS,2025-07-18,48,100,100,3.0
+49th_bcs,1,Bangla Language & Literature,21,21,49th_bcs,49th BCS,2025-10-10,49,100,100,21.0
+49th_bcs,2,English Language & Literature,20,20,49th_bcs,49th BCS,2025-10-10,49,100,100,20.0
+49th_bcs,3,Bangladesh Affairs,19,19,49th_bcs,49th BCS,2025-10-10,49,100,100,19.0
+49th_bcs,4,International Affairs,20,20,49th_bcs,49th BCS,2025-10-10,49,100,100,20.0
+49th_bcs,8,Mathematical Reasoning,20,20,49th_bcs,49th BCS,2025-10-10,49,100,100,20.0
+50th_bcs,1,Bangla Language & Literature,31,31,50th_bcs,50th BCS,2026-01-30,50,200,200,15.5
+50th_bcs,2,English Language & Literature,31,31,50th_bcs,50th BCS,2026-01-30,50,200,200,15.5
+50th_bcs,3,Bangladesh Affairs,22,22,50th_bcs,50th BCS,2026-01-30,50,200,200,11.0
+50th_bcs,4,International Affairs,30,30,50th_bcs,50th BCS,2026-01-30,50,200,200,15.0
+50th_bcs,5,"Geography, Environment & Disaster Management",5,5,50th_bcs,50th BCS,2026-01-30,50,200,200,2.5
+50th_bcs,6,General Science,18,18,50th_bcs,50th BCS,2026-01-30,50,200,200,9.0
+50th_bcs,7,Computer & Information Technology,16,16,50th_bcs,50th BCS,2026-01-30,50,200,200,8.0
+50th_bcs,8,Mathematical Reasoning,21,21,50th_bcs,50th BCS,2026-01-30,50,200,200,10.5
+50th_bcs,9,Mental Ability,10,10,50th_bcs,50th BCS,2026-01-30,50,200,200,5.0
+50th_bcs,10,"Ethics, Values & Good Governance",16,16,50th_bcs,50th BCS,2026-01-30,50,200,200,8.0
